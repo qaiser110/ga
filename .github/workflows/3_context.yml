@@ -1,0 +1,18 @@
+name: Output information
+on: workflow_dispatch
+jobs:
+  info:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Output Github context
+        run: echo "${{ toJson(github) }}"
+      - name: Output Job context
+        run: echo "${{ toJson(job) }}"
+      - name: Output Runner context
+        run: echo "${{ toJson(runner) }}"
+      - name: Output Steps context
+        run: echo "${{ toJson(steps) }}"
+      - name: Output Env context
+        run: echo "${{ toJson(env) }}"
+      - name: Output Secrets context
+        run: echo "${{ toJson(secrets) }}"
