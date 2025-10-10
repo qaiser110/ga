@@ -1,0 +1,140 @@
+{
+  "scopeName": "source.yaml.github-actions",
+  "fileTypes": [".github/workflows/*.yml", ".github/workflows/*.yaml"],
+  "patterns": [
+    {
+      "include": "source.yaml"
+    },
+    {
+      "match": "^(\\s*)(-\\s+name:\\s*)(.+)$",
+      "captures": {
+        "2": {
+          "name": "keyword.other.definition.step-name.github-actions"
+        },
+        "3": {
+          "name": "entity.name.command.step-name.github-actions"
+        }
+      }
+    },
+    {
+      "match": "^(\\s*)(-\\s+run:\\s*)(.*)$",
+      "captures": {
+        "2": {
+          "name": "keyword.other.definition.step-command.github-actions"
+        },
+        "3": {
+          "name": "string.unquoted.command.run.github-actions"
+        }
+      }
+    },
+    {
+      "match": "^(\\s*)(-\\s+uses:\\s*)(.+)$",
+      "captures": {
+        "2": {
+          "name": "keyword.other.definition.step-uses.github-actions"
+        },
+        "3": {
+          "name": "string.quoted.double.action-reference.github-actions"
+        }
+      }
+    },
+    {
+      "match": "^(\\s*)(-\\s+with:\\s*)$",
+      "captures": {
+        "2": {
+          "name": "keyword.other.definition.step-with.github-actions"
+        }
+      }
+    },
+    {
+      "match": "^(\\s*)(-\\s+if:\\s*)(.+)$",
+      "captures": {
+        "2": {
+          "name": "keyword.other.definition.step-condition.github-actions"
+        },
+        "3": {
+          "name": "string.unquoted.condition.github-actions"
+        }
+      }
+    },
+    {
+      "match": "^(\\s*)(-\\s+env:\\s*)$",
+      "captures": {
+        "2": {
+          "name": "keyword.other.definition.step-env.github-actions"
+        }
+      }
+    },
+    {
+      "match": "^(\\s*)(-\\s+working-directory:\\s*)(.+)$",
+      "captures": {
+        "2": {
+          "name": "keyword.other.definition.step-working-dir.github-actions"
+        },
+        "3": {
+          "name": "string.unquoted.path.github-actions"
+        }
+      }
+    },
+    {
+      "match": "^(\\s*)(-\\s+shell:\\s*)(.+)$",
+      "captures": {
+        "2": {
+          "name": "keyword.other.definition.step-shell.github-actions"
+        },
+        "3": {
+          "name": "string.unquoted.shell.github-actions"
+        }
+      }
+    },
+    {
+      "match": "^(\\s*)(jobs:\\s*)$",
+      "captures": {
+        "2": {
+          "name": "entity.name.section.jobs.github-actions"
+        }
+      }
+    },
+    {
+      "match": "^(\\s*)(on:\\s*)$",
+      "captures": {
+        "2": {
+          "name": "entity.name.section.triggers.github-actions"
+        }
+      }
+    },
+    {
+      "match": "^(\\s*)(runs-on:\\s*)(.+)$",
+      "captures": {
+        "2": {
+          "name": "keyword.other.definition.runner.github-actions"
+        },
+        "3": {
+          "name": "string.unquoted.runner.github-actions"
+        }
+      }
+    },
+    {
+      "match": "^(\\s*)(steps:\\s*)$",
+      "captures": {
+        "2": {
+          "name": "entity.name.section.steps.github-actions"
+        }
+      }
+    },
+    {
+      "match": "^(\\s*)(name:\\s*)(.+)$",
+      "captures": {
+        "2": {
+          "name": "keyword.other.definition.workflow-name.github-actions"
+        },
+        "3": {
+          "name": "string.unquoted.workflow-name.github-actions"
+        }
+      }
+    }
+  ]
+}
+
+
+

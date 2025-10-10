@@ -1,0 +1,39 @@
+{
+  "scopeName": "source.yaml.github-actions",
+  "fileTypes": [".github/workflows/*.yml", ".github/workflows/*.yaml"],
+  "patterns": [
+    {
+      "include": "source.yaml"
+    },
+    {
+      "match": "^(\\s*)(name)(?=\\s*:)",
+      "captures": {
+        "2": { "name": "entity.name.section.name.github-actions" }
+      }
+    },
+    {
+      "match": "^(\\s*)(uses)(?=\\s*:)",
+      "captures": {
+        "2": { "name": "entity.name.command.uses.github-actions" }
+      }
+    },
+    {
+      "match": "^(\\s*)(run)(?=\\s*:)",
+      "captures": {
+        "2": { "name": "entity.name.command.run.github-actions" }
+      }
+    },
+    {
+      "begin": "^(\\s*run\\s*:\\s*)",
+      "beginCaptures": {
+        "1": { "name": "entity.name.command.run-keyword.github-actions" }
+      },
+      "end": "(?=^\\s*\\S|\\Z)",
+      "name": "string.unquoted.command.run.github-actions"
+    },
+    {
+      "match": "\\$\\{\\{[^}]+\\}\\}",
+      "name": "variable.other.expression.github-actions"
+    }
+  ]
+}

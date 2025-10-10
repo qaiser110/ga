@@ -1,0 +1,154 @@
+{
+  "files.associations": {
+    "**/.github/workflows/*.yml": "yaml-github-actions",
+    "**/.github/workflows/*.yaml": "yaml-github-actions"
+  },
+  "editor.tokenColorCustomizations": {
+    "textMateRules": [
+      {
+        "scope": "keyword.control.name.github-actions",
+        "settings": {
+          "foreground": "#7f7f7f"
+        }
+      },
+      {
+        "scope": "string.unquoted.step-name.github-actions",
+        "settings": {
+          "foreground": "#0b70ce",
+          "fontStyle": "bold"
+        }
+      },
+      {
+        "scope": "keyword.control.runs-on.github-actions",
+        "settings": {
+          "foreground": "#0b70ce"
+        }
+      },
+      {
+        "scope": "string.unquoted.runner.github-actions",
+        "settings": {
+          "foreground": "#F39C12"
+        }
+      },
+      {
+        "scope": "entity.name.section.steps.github-actions",
+        "settings": {
+          "foreground": "#0b70ce"
+        }
+      },
+      {
+        "scope": "keyword.control.run.github-actions",
+        "settings": {
+          "foreground": "#FF6B6B",
+          "fontStyle": "bold"
+        }
+      },
+      {
+        "scope": "keyword.control.uses.github-actions",
+        "settings": {
+          "foreground": "#4ECDC4",
+          "fontStyle": "bold"
+        }
+      },
+      {
+        "scope": "keyword.control.with.github-actions",
+        "settings": {
+          "foreground": "#79B8FF",
+          "fontStyle": "bold"
+        }
+      },
+      {
+        "scope": "keyword.control.if.github-actions",
+        "settings": {
+          "foreground": "#9B59B6",
+          "fontStyle": "bold"
+        }
+      },
+      {
+        "scope": "keyword.control.env.github-actions",
+        "settings": {
+          "foreground": "#2ECC71",
+          "fontStyle": "bold"
+        }
+      },
+      {
+        "scope": "keyword.control.working-directory.github-actions",
+        "settings": {
+          "foreground": "#1ABC9C",
+          "fontStyle": "bold"
+        }
+      },
+      {
+        "scope": "keyword.control.shell.github-actions",
+        "settings": {
+          "foreground": "#E91E63",
+          "fontStyle": "bold"
+        }
+      },
+      {
+        "scope": "keyword.control.workflow-name.github-actions",
+        "settings": {
+          "foreground": "#FF9D00",
+          "fontStyle": "bold"
+        }
+      },
+      {
+        "scope": "string.unquoted.command.run.github-actions",
+        "settings": {
+          "foreground": "#FFE66D",
+          "fontStyle": "italic"
+        }
+      },
+      {
+        "scope": "string.quoted.double.action-reference.github-actions",
+        "settings": {
+          "foreground": "#79B8FF"
+        }
+      },
+      {
+        "scope": "string.unquoted.condition.github-actions",
+        "settings": {
+          "foreground": "#FFAB70"
+        }
+      },
+      {
+        "scope": "string.unquoted.path.github-actions",
+        "settings": {
+          "foreground": "#1ABC9C"
+        }
+      },
+      {
+        "scope": "string.unquoted.shell.github-actions",
+        "settings": {
+          "foreground": "#E91E63"
+        }
+      },
+      {
+        "scope": "string.unquoted.workflow-name.github-actions",
+        "settings": {
+          "foreground": "#FF9D00"
+        }
+      },
+      {
+        "scope": "entity.name.section.jobs.github-actions",
+        "settings": {
+          "foreground": "#F97583",
+          "fontStyle": "bold"
+        }
+      },
+      {
+        "scope": "entity.name.section.on.github-actions",
+        "settings": {
+          "foreground": "#F97583",
+          "fontStyle": "bold"
+        }
+      },
+      {
+        "scope": "variable.other.expression.github-actions",
+        "settings": {
+          "foreground": "#A8E6CF"
+        }
+      }
+    ]
+  }
+}

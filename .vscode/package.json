@@ -1,0 +1,35 @@
+{
+  "name": "github-actions-syntax",
+  "displayName": "GitHub Actions Syntax",
+  "description": "Custom syntax highlighting for GitHub Actions YAML files",
+  "version": "1.0.0",
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "languages": [
+      {
+        "id": "yaml-github-actions",
+        "aliases": [
+          "GitHub Actions",
+          "github-actions"
+        ],
+        "extensions": [
+          ".github/workflows/*.yml",
+          ".github/workflows/*.yaml"
+        ],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "yaml-github-actions",
+        "scopeName": "source.yaml.github-actions",
+        "path": "./github-actions-grammar.tmLanguage.json"
+      }
+    ]
+  }
+}
