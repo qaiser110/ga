@@ -6,13 +6,24 @@ jobs:
     steps:
       - name: Output Github context
         run: echo "${{ toJson(github) }}"
+
+      - name: Output github.ref context
+        run: echo "${{ github.ref }}"
+
       - name: Output Job context
-        run: echo "${{ toJson(job) }}"
+        env:
+          JOB_CONTEXT: ${{ toJson(job) }}
+        run: echo "$JOB_CONTEXT"
+
       - name: Output Runner context
         run: echo "${{ toJson(runner) }}"
-      - name: Output Steps context
-        run: echo "${{ toJson(steps) }}"
-      - name: Output Env context
-        run: echo "${{ toJson(env) }}"
-      - name: Output Secrets context
-        run: echo "${{ toJson(secrets) }}"
+
+      - name: Output vars context
+        run: echo "${{ toJson(vars) }}"
+
+      # https://docs.github.com/en/actions/reference/workflows-and-actions/variables
+      - name: Output some environment variables
+        run: |
+          echo "GITHUB_JOB - $GITHUB_JOB"
+          echo "GITHUB_EVENT_NAME - $GITHUB_EVENT_NAME"
+          echo "${{ toJson(secrets) }}"

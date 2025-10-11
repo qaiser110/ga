@@ -1,0 +1,11 @@
+name: Literals & Functions
+env:
+  MY_ENV_VAR: "build 33"
+on: workflow_dispatch
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    if: ${{ contains('Hello world', 'llo') }} # true
+    steps:
+      - name: Use env var
+        run: echo "The value of MY_ENV_VAR is $MY_ENV_VAR"

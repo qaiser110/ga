@@ -1,0 +1,39 @@
+name: Literals & Functions
+env:
+  MY_ENV_VAR: ${{ github.ref == 'refs/heads/main' && 'value_for_main_branch' || 'value_for_other_branches' }}
+on:
+  workflow_dispatch:
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    if: ${{ contains('Hello world', 'llo') }} # true
+    steps:
+      - name: Use env var
+        run: echo "The value of MY_ENV_VAR is $MY_ENV_VAR"
+
+      - name: Check if event_name is push or pull_request
+        run: echo "${{ contains(fromJSON('["push", "pull_request"]'), github.event_name) }}"
+
+      - name: Deploy build to target
+        run: echo "${{ contains('Hello world', 'llo') }}"
+
+      - name: Check if 'Hello world' starts with 'He'
+        run: echo "${{ startsWith('Hello world', 'He') }}"
+
+      - name: Check if 'Hello world' ends with 'ld'
+        run: echo "${{ endsWith('Hello world', 'ld') }}"
+
+      - name: Check if github.ref starts with 'refs/heads/main'
+        run: echo "${{ startsWith(github.ref, 'refs/heads/main') }}"
+
+      - name: Check if github.ref ends with 'main'
+        run: echo "${{ endsWith(github.ref, 'main') }}"
+
+      - name: Use join function
+        run: echo "${{ join(fromJSON('["Hello", "world"]'), ' ') }}"
+
+      - name: Use format function - Returns 'Hello Mona the Octocat'
+        run: format('Hello {0} {1} {2}', 'Mona', 'the', 'Octocat')
+
+      - name:
+        run: format('Hello {0} {1} {2}', 'Mona', 'the', 'Octocat')
